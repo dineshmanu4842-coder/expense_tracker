@@ -1,0 +1,10 @@
+[2025-12-01 14:30:12] INFO: Application started
+[2025-12-01 14:30:15] INFO: Database initialized
+[2025-12-01 14:30:20] INFO: User 'dinesh' registered successfully
+[2025-12-01 14:30:25] INFO: User 'dinesh' logged in (user_id=1)
+[2025-12-01 14:31:10] INFO: Expense added (user_id=1, amount=250, category='Food', date=2025-12-01)
+[2025-12-01 14:32:05] INFO: Expense deleted (expense_id=3)
+[2025-12-01 14:33:40] INFO: Expenses exported to exports/expenses_export.csv
+[2025-12-01 14:34:50] WARNING: Budget limit exceeded (limit=5000, total=5200)
+[2025-12-01 14:35:30] INFO: Cleanup executed - 12 old expenses removed
+[2025-12-01 14:36:00] INFO: Application closed

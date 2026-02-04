@@ -1,0 +1,86 @@
+/* Dark Mode Theme */
+
+/* Base Window */
+QWidget {
+    background-color: #121212;
+    color: #E0E0E0;
+    font-family: "Segoe UI";
+    font-size: 12pt;
+}
+
+/* Labels */
+QLabel {
+    color: #E0E0E0;
+    font-size: 13pt;
+    font-weight: bold;
+}
+
+/* Buttons */
+QPushButton {
+    background-color: #4CAF50;   /* Green */
+    color: white;
+    font-weight: bold;
+    border-radius: 6px;
+    padding: 8px 16px;
+}
+QPushButton:hover {
+    background-color: #45a049;   /* Darker Green */
+}
+QPushButton:pressed {
+    background-color: #3e8e41;   /* Even darker */
+}
+
+/* Line Edit */
+QLineEdit {
+    border: 1px solid #555;
+    border-radius: 4px;
+    padding: 6px;
+    background-color: #1E1E1E;
+    color: #E0E0E0;
+}
+QLineEdit:focus {
+    border: 1px solid #4CAF50;
+}
+
+/* ComboBox */
+QComboBox {
+    border: 1px solid #555;
+    border-radius: 4px;
+    padding: 4px;
+    background-color: #1E1E1E;
+    color: #E0E0E0;
+}
+QComboBox::drop-down {
+    border: none;
+}
+QComboBox QAbstractItemView {
+    background-color: #1E1E1E;
+    selection-background-color: #4CAF50;
+    selection-color: white;
+}
+
+/* Table */
+QTableWidget {
+    background-color: #1E1E1E;
+    gridline-color: #333;
+    font-size: 11pt;
+    color: #E0E0E0;
+}
+QHeaderView::section {
+    background-color: #333;
+    color: #E0E0E0;
+    padding: 4px;
+    border: none;
+}
+
+/* Date Edit */
+QDateEdit {
+    border: 1px solid #555;
+    border-radius: 4px;
+    padding: 6px;
+    background-color: #1E1E1E;
+    color: #E0E0E0;
+}
+QDateEdit:focus {
+    border: 1px solid #4CAF50;
+}

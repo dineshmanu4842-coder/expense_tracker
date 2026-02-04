@@ -1,0 +1,9 @@
+ID,Amount,Category,Note,Payment Method,Date
+1,500.0,Entertainment,picture,Cash,2025-12-01
+3,500.0,Food,burger,UPI,2025-12-01
+5,2000.0,Health,checup,Cash,2025-12-02
+6,700.0,Other,ticket,UPI,2025-12-03
+7,600.0,Entertainment,movie,Cash,2025-12-04
+8,500.0,Entertainment,movie,UPI,2025-12-08
+10,1000.0,Shopping,shoping with friends,Cash,2026-01-03
+12,1000.0,Shopping,shopping with family,Cash,2026-01-11
